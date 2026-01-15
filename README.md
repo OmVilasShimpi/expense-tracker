@@ -43,29 +43,6 @@ This project focuses on clean backend architecture, authentication, and user-sco
 - Swagger / OpenAPI
 - Git & GitHub/GitLab
 - Azure Data Studio (database management)
-
----
-
-## 📁 Project Structure
-ExpenseTracker/
-├── ExpenseTracker.Api/
-│ ├── Program.cs
-│ ├── Endpoints/
-│ │ ├── EndpointHelpers.cs
-│ │ ├── AuthEndpoints.cs
-│ │ ├── ExpenseEndpoints.cs
-│ │ ├── ReportEndpoints.cs
-│ │ └── UtilityEndpoints.cs
-│ └── ...
-│
-├── ExpenseTracker.Domain/
-│ └── Entities, enums, core models
-│
-├── ExpenseTracker.Infrastructure/
-│ └── DbContext, migrations, data access
-│
-└── ExpenseTracker.sln
-
 ---
 
 ## 🔐 Authentication Flow (High Level)
@@ -113,16 +90,6 @@ are stored in environment-specific `appsettings` files and **not committed to Gi
 - CI/CD pipeline
 - Cloud deployment
 - Analytics & charts
-
----
-
-## 👤 Author
-
-Built as a portfolio-grade project to demonstrate:
-- Secure backend development
-- Clean architecture
-- Real-world API design
-
 ---
 
 ## 📄 License
